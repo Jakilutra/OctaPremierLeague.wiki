@@ -13,8 +13,9 @@
 * Player Ranking - Sort out Tiers placed formula.
 * Player Ranking - Fix team formula to deal with multiple trades of the same player.
 * Player Ranking - Conditional formatting.
-* Player Ranking - Replay stats.
-* Player Ranking - Take into account Battle Wins.
+* Player Ranking - Replay stats module.
+* Player Ranking - Blank wins module.
+* Player Ranking - Battle wins module.
 * Player Ranking - Merge Official Ties with Official Dead, then have Battle Ties as a column.
 * Player Ranking - more accurate PIP while not completely filled.
 * Brackets - Teams Conditional Formatting / Config.
