@@ -23,7 +23,7 @@
 * Brackets - Incorporate individual difference.
 * Weeks - take into account FTXW.
 * Weeks - Tie columns.
-* Weeks - Days column (based on replay day)
+* Weeks - Days column (2-letter abbreviation based on replay day)
 * Weeks - best of x compatible.
 * Weeks - Multiple Replays, only link the decisive one.
 * Weeks - OP / ED Generator
