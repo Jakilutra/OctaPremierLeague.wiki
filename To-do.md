@@ -1,6 +1,5 @@
 # To-do
 
-* Quick Ranking - Fix Team Values
 * Quick Ranking - Do 20 columns (with option to hide the irrelevant ones).
 * Quick Ranking - Get Player lists as arrays.
 * Quick Ranking - Auto-sort and update.
