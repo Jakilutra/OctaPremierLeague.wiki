@@ -5,6 +5,7 @@
 * Quick Ranking - Auto-sort and update.
 * Team Ranking - Add extra condition which allows a win to also be declared when a team has 6 individual wins or more in a week.
 * Team Ranking - Add Individual Difference.
+* Team Ranking - Add Fail Points (Blank Losses*2 + Blank Ties*1)
 * Team Ranking - Add tiebreakers.
 * Team Ranking - More accurate dead game measure.
 * Team Ranking - Preview Score.
