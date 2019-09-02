@@ -6,7 +6,7 @@
 * Team Ranking - Add extra condition which allows a win to also be declared when a team has 6 individual wins or more in a week.
 * Team Ranking - Add Individual Difference.
 * Team Ranking - Add Fail Points (Blank Losses X 2 + Blank Ties X 1)
-* Team Ranking - For RoAPL - sort by Points -> Individual Wins -> Least Fail Points -> Least Adjudged Losses.
+* Team Ranking - For RoAPL - sort by Team Points -> Individual Wins (Points) -> Least Fail Points
 * Team Ranking - Add tiebreakers.
 * Team Ranking - More accurate dead game measure.
 * Team Ranking - Preview Score.
