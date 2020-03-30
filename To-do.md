@@ -37,3 +37,4 @@
 * Power Rankings - Power Rankings vs Actual Rankings
 * Sort out ranking columns / sorting filters in all sheets.
 * Add Tiebreaker stats to quick ranking, brackets and team sheets, result breakdown.
+* Auction - Explain how to copy to spreadsheet (modify raw log)
