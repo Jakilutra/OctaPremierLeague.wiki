@@ -60,7 +60,7 @@
 
 * Auction - Explain how to copy to spreadsheet (modify raw log)
 
-# General
+## General
 
 * Sort out ranking columns / sorting filters in all sheets.
 * Add Tiebreaker stats to quick ranking, brackets and team sheets, result breakdown.
