@@ -50,6 +50,7 @@
 * Get player list from auction sheet.
 * fix design.
 * Results breakdown for Semis and Finals.
+* Banned Player / Manager Fix.
 
 ### Power Rankings
 
