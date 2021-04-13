@@ -8,7 +8,7 @@
 
 ### Team Ranking
 
-* Fix Exports (Week 3 onwards for cumulative, semi-finals and finals for non-cumulative).
+* Fix Exports (Week 3 onwards for cumulative, semi-finals and finals for non-cumulative). [Suspected Done]
 * Add tiebreakers.
 * Add extra condition which allows a win to also be declared when a team has 6 individual wins or more in a week.
 * Add Individual Difference.
