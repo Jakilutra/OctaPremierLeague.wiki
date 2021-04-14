@@ -24,7 +24,7 @@
 * Replay stats module.
 * Blank wins module.
 * Battle wins module.
-* Merge Official Ties with Official Dead, then have Battle Ties as a column.
+* Battle Ties as a column.
 * more accurate PIP while not completely filled.
 * Solution for no incentive matches.
 
